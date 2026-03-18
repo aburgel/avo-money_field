@@ -15,5 +15,5 @@ Gem::Specification.new do |spec|
   spec.homepage = "https://avohq.io"
   spec.license = "MIT"
 
-  spec.add_dependency "money-rails", "~> 1.12"
+  spec.add_dependency "money-rails", ">= 1.12", "< 4.0"
 end
